@@ -1,3 +1,4 @@
+
 # TCM³Net: Temporal Convolutional Multi-task Multimodal Network
 
 > A Multi-task Deep Learning Framework for Human Activity Recognition (HAR) and Indoor Localization using BLE RSSI and Smartphone Sensors.
@@ -240,3 +241,4 @@ This project investigates whether joint learning of HAR and Indoor Localization 
 ## License
 
 This project is intended for academic and research purposes.
+# TCM3Net
